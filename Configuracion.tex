@@ -1,0 +1,123 @@
+
+
+%----------Paquetes necesarios para dar formato ----------%
+\usepackage[top=2.5cm, bottom=3.2cm, outer=3cm, inner=3cm]{geometry} % Configura los márgenes del documento
+\usepackage{eso-pic} % Permite agregar elementos en posiciones específicas del documento
+\usepackage{blindtext} % Genera texto de relleno para pruebas de diseño
+\usepackage{ragged2e} % Mejora la alineación del texto a la izquierda y permite justificación
+\usepackage[spanish]{babel} % Proporciona soporte para el idioma español
+\usepackage[defaultfam,tabular,lining]{montserrat} % Carga la fuente Montserrat
+\usepackage[T1]{fontenc} % Configura la codificación de la fuente para caracteres acentuados
+\usepackage{xcolor} % Permite definir y usar colores en el documento
+\usepackage{tocloft} % Ofrece herramientas para personalizar el índice y su formato
+\usepackage{multirow,booktabs,setspace,caption}
+\usepackage{tikz}
+%\usepackage{tcolorbox}
+\usepackage{colortbl}
+\usepackage{tabularx}
+\usepackage{mathrsfs}
+\usepackage{graphicx}
+\usepackage{subcaption}
+%\usepackage{tikz}
+%\usepackage{amsmath}
+%\usepackage[margin=1in]{geometry}
+
+
+%----------Algunos paquetes necesarios para escribir matemáticas ----------%
+\usepackage{mathtools} % Extiende amsmath con más opciones para fórmulas matemáticas.
+\usepackage{amsmath} % Paquete esencial para la creación de ecuaciones y ambientes matemáticos.
+\usepackage{amsthm} % Permite definir teoremas, proposiciones y demostraciones.
+\usepackage{amssymb} % Proporciona símbolos matemáticos adicionales.
+\usepackage{amsbsy} % Ofrece caracteres en negrita para símbolos matemáticos.
+\usepackage{amsfonts} % Fuente matemática con caracteres especiales.
+\usepackage{amstext} % Permite incluir texto en modo matemático.
+\usepackage{amscd} % Para diagramas conmutativos en matemáticas.
+\usepackage{nccmath} % Simplifica el ajuste de ecuaciones y fórmulas.
+\usepackage{bbm} % Ofrece caracteres en "blackboard bold" como letras y números.
+\usepackage{fancyhdr} % Para personalizar encabezados y pies de página
+\usepackage{graphicx} % Incluye gráficos e imágenes en el documento.
+\usepackage{enumerate} % Permite personalizar listas enumeradas.
+\usepackage[utf8]{inputenc} % Configura la codificación de caracteres a UTF-8, ideal para español.
+\usepackage{hyperref} % Añade enlaces y referencias clicables en el documento.
+\usepackage{float} % Controla la posición de objetos flotantes, como figuras o tablas.
+\setcounter{MaxMatrixCols}{30} % Permite matrices con hasta 30 columnas en entornos de ecuaciones.
+%\usepackage[most]{tcolorbox} % Crea cajas de color para resaltar contenido.
+\usepackage{lipsum} % Genera texto de prueba o marcador de posición.
+
+% Para escribir las referencias en formato APA en español
+\usepackage[
+backend=biber,
+style = apa,
+maxbibnames = 99,
+%style = authortitle,
+]{biblatex} % Estilo de citas APA usando el motor biber.
+\addbibresource{ListaDeReferencias.bib} % Archivo de base de datos para las referencias.
+\DeclareLanguageMapping{spanish}{spanish-apa} % Configura el estilo APA en español.
+\usepackage{setspace} %Configura el espaciado
+
+\allowdisplaybreaks % Permite que las ecuaciones largas se dividan entre páginas.
+
+%------------------------------------------------------------ %
+
+%----------Encabezados ----------%
+% Definición del color azul
+\definecolor{blueunadm}{RGB}{32, 74, 61}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt} % Elimina la línea del encabezado
+
+%------Colortablas----%
+
+\definecolor{cielo}{HTML}{A8D8EA}
+\definecolor{purpura}{HTML}{AA96DA}
+\definecolor{rosa}{HTML}{FCBAD3}
+\definecolor{amarillo}{HTML}{FFFFD2}
+
+% Configuración de los números en estilo antiguo
+%\renewcommand*\oldstylenums[1]{{\fontfamily{Montserrat-TOsF}\selectfont #1}}
+
+% Personaliza el título del índice
+\AtBeginDocument{
+    \renewcommand{\contentsname}{
+       \centering
+        \fontsize{12}{18}\selectfont
+        \textcolor{blueunadm}{\textbf{ÍNDICE}}
+    
+}
+
+
+% Personaliza el título del índice
+\AtBeginDocument{
+    \renewcommand{\bibname}{
+        \centering
+        \fontsize{12}{18}\selectfont
+        \textcolor{blueunadm}{\textbf{REFERENCIAS}}
+    }
+}
+
+% Cambia el color de las secciones en el índice
+\renewcommand{\cftsecfont}{\color{blueunadm}}
+
+
+
+
+
+
+
+%Ambiente figuras APA
+\DeclareCaptionLabelSeparator*{spaced}{\\[2ex]}
+\captionsetup[table]{textfont=it,format=plain,justification=justified,
+  singlelinecheck=false,labelsep=spaced,skip=0pt}
+\captionsetup[figure]{labelsep=period,labelfont=bf,justification=justified,
+  singlelinecheck=false,font=doublespacing}
+%------------------------------------------------------------ %
+
+\hypersetup{
+    colorlinks=true,      % Los enlaces se ven como texto coloreado (no cuadros)
+    linkcolor=blue,        % Color de los enlaces internos (índice, figuras, etc.)
+    citecolor=blue,        % Color de las citas
+    urlcolor=blue,         % Color de los enlaces externos (URL)
+    filecolor=magenta,     % Color de los enlaces a archivos
+    pdfborder={0 0 0}      % Sin bordes (sin cuadros) alrededor de los links
+}

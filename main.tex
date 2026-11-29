@@ -1,0 +1,96 @@
+\documentclass[12pt]{book}
+\usepackage[spanish]{babel} % Para que el título salga como "Índice general" o "Tabla de contenido"
+\usepackage[utf8]{inputenc}
+%---------- Documento  ----------%
+
+
+\input{Configuracion.tex} 
+\begin{document}  
+           
+%---------- Portada  ----------%
+\begin{titlepage}
+    \ \\
+    \ \\ 
+    \AddToShipoutPictureBG*{\includegraphics[width=\paperwidth,height=\paperheight]{imagenes/Caratula_taekwondo_Alex.png}}
+    %\clearpage
+    \thispagestyle{empty}
+
+    %\begin{center}
+        %\fontsize{14}{30}\selectfont\textbf{{\huge{Legión Taekwondo}}} \\ 
+        %\vspace{2cm}
+        %\fontsize{14}{30}\selectfont\textbf{Trabajo de Investigación para cinta negra}\\
+        %\vspace{1cm}
+        %\fontsize{14}{30}\selectfont\textbf{Tema libre: Un experimento de visión por computadora}\\
+        %\vspace{1cm}
+        %\fontsize{14}{30}\selectfont\textbf{Alumno: Jared Ignacio Araujo Hernández}\\
+
+    %\end{center}
+
+
+    %\vspace{5cm}
+    %\begin{flushright}
+        %\fontsize{14}{30}\selectfont
+            %\hspace{2cm}Profesores: Juan Chávez C.N 3er DAN, Isabel Rivera C.N 3er DAN\\
+            %\hspace{2cm}Escuela: Legión Taekwondo Santa Bárbara \\
+            %\hspace{2cm} Matrícula: ES1921023089\\%
+            %\hspace{2cm} Grupo: MT-MGNE-2501-B2-001 \\%
+            %\hspace{2cm} Actividad 1 Unidad 3: Independencia del postulado de las paralelas.\\%
+            %\hspace{2cm} Fecha de entrega: 10 de diciembre del 2026 \\
+        
+   % \end{flushright}
+
+\end{titlepage}
+
+%------------------------------------------------------------ %
+
+
+
+%---------- Fondo cada página  ----------%
+\clearpage
+\AddToShipoutPictureBG{\includegraphics[width=\paperwidth,height=\paperheight]{imagenes/Fondo_Pantalla_Taekwondo.png}}
+
+
+%---------- Tabla de contenido  ----------%
+\tableofcontents
+
+%\mainmatter
+
+    %---------- Capítulo 1  ----------%
+    %\spacing{1.5} % A partir de este momento vamos a usar espaciado a 1.5%
+    \chapter{Historia a nivel mundial del Tekwondo}\label{chap:mundialtaekwondo}
+    \input{Capitulos/1Capítulo/Historia a nivel mundial del Taekwondo}
+    \newpage
+
+    %---------- Capítulo 2  ----------%
+    \chapter{Historia del Taekwondo en México}\label{chap:Méxicotaekwondo}
+    \input{Capitulos/2Capítulo/Historia del Taekwondo en México}
+    \newpage
+
+    %---------- Capítulo 3  ----------%
+    \chapter{Filosofía del Taekwondo}\label{chap:Filosofíataekwondo}
+    \input{Capitulos/3Capítulo/Filosofía del Taekwondo}
+    \newpage
+
+    %---------- Capítulo 4  ----------%
+    \chapter{Significado del Taekwondo}\label{chap:Significadotaekwondo}
+    \input{Capitulos/4Capítulo/Significado del Taekwondo}
+    \newpage
+
+    %---------- Capítulo 5  ----------%
+    \chapter{Terminología del Taekwondo}\label{chap:terminologíataekwondo}
+    \input{Capitulos/5Capítulo/Terminología del Taekwondo}
+    \newpage
+
+    %---------- Capítulo 6  ----------%
+    \chapter{¿Puede una computadora “ver” mi poomsae?}\label{chap:verpoomsae}
+    \input{Capitulos/6Capítulo/Tema libre}
+    \newpage
+    
+    %\backmatter
+
+%---------- Referencias  ----------%
+\input{Referencias}
+
+%---------- Final del documento  ----------%
+  
+\end{document}                  

@@ -1,0 +1,601 @@
+\section{Introdcción}
+Desde hace aproximadamente 5 años practico taekwondo, primero 3 años en mi escuerla donde realizo mis estudios de primaria y después en el Dojan de Legión Taekwondo en Santa Bárbara Edo. De México, con el instructor Juan Chávez C.N 3er DAN. Una de las partes que más me gusta, es el poomsae: una serie de movimientos que se hacen siempre en el mismo orden, como si fuera una pelea contra oponentes imaginarios.\\
+
+En cada clase mi instructor me corrige cosas como “dobla más la rodilla”, “estira bien el brazo” o “baja la cadera”. Un día me pregunté: si una computadora puede ver esos mismos errores al igual que mi instructor.\\
+
+Hoy en día las computadoras y los teléfonos pueden reconocer caras en las fotos, leer placas de autos y hasta seguir los movimientos de una persona que baila frente a una cámara.\\
+
+A esa capacidad se le llama visión por computadora. Existen programas gratuitos, como MediaPipe Pose, que miran un video de una persona y dibujan encima un “esqueleto” hecho de puntos y líneas.Con ese esqueleto se pueden medir ángulos del cuerpo, por ejemplo qué tan doblada está se encuentra la rodilla.\\
+
+En este trabajo uso esa idea para estudiar mi propio poomsae. Elegí Taegeuk Chil Jang, que es el séptimo poomsae de la serie Taegeuk, y me concentré en cuatro posturas clave. Grabé videos, obtuvimos imágenes con el esqueleto dibujado y medí los ángulos con un programa. Después comparé mis ángulos con los de mi instructor.
+
+\section{Pregunta de investigación}
+¿Puede una computadora detectar la posición de mi cuerpo en un poomsae con suficiente precisión como para medir los ángulos de mis rodillas y codos, y compararlos con los de mi instructor?
+
+\section{Hipótesis}
+Creo que la computadora sí podrá ubicar las partes de mi cuerpo y que con esos puntos podré medir ángulos parecidos a los reales. También creo que mis ángulos serán diferentes a los de mi instructor en algunas posturas, sobre todo en la posición de tigre (beom seogi), porque es nueva para mí y es donde más me corrigen. Pero también creo que la computadora tendrá problemas cuando el video tenga poca luz o cuando un brazo tape al otro.
+
+\section{Objetivos}
+\subsection{Objetivo general} Investigar si un programa de visión por computadora puede ayudar a revisar las posturas de un poomsae.
+\subsection{Objetivos específicos}
+\begin{itemize}
+    \item Explicar qué es el poomsae y por qué la forma correcta de las posturas es importante.
+    \item Explicar, con palabras sencillas, qué es la visión por computadora y cómo una computadora encuentra las partes del cuerpo en una imagen.
+    \item Medir los ángulos de rodillas y codos en cuatro posturas de Taegeuk Chil Jang, usando imágenes con el esqueleto dibujado utilizando ().
+    \item Comparar mis ángulos con los de mi instructor usando un “semáforo” de colores.
+    \item Reconocer qué cosas puede medir la computadora y qué cosas no.
+\end{itemize}
+
+\section{¿Cómo se realizó el proyecto?}
+Este proyecto lo hice con ayuda de mi papá José Ignacio Araujo Escalona (Ingeniero en Computación) y de mi mamá (Licenciada en Matemáticas). Elegí uno de los poomsae que más me gustan, las posturas que se van a analizar, investigué por qué los ángulos importan en el taekwondo, hice las grabaciones con ayuda de mi instructora Isabel Rivera C.N 3er DAN, interpreté los resultados y preparé la presentación con la ayuda de mis papás, para la parte técnica se obtuvieron las imágenes con el esqueleto y con la ayuda del programa se obtuvieron las mediciones de los ángulos.
+\section{Qué es el poomsae y por qué es importante}
+
+El taekwondo es un arte marcial que nació en Corea. Como expliqué antes, su nombre significa “el camino del pie y del puño”. Es famoso por sus patadas altas y rápidas, y desde los Juegos Olímpicos de Sídney 2000 es un deporte olímpico oficial, como expliqué en la sección de historia.
+Pero el taekwondo no es solo pelear.\\
+
+También enseña respeto, disciplina, paciencia y control. Por eso en el dojang (el lugar donde entrenamos) saludamos con una reverencia, usamos un uniforme llamado dobok y avanzamos por cinturones de colores conforme aprendemos.
+\subsection{¿Qué es un poomsae?}
+Un poomsae (también se escribe pumsae) es una secuencia fija de técnicas de defensa y ataque: bloqueos, golpes de puño y patadas, unidos por posiciones y giros. Se hace solo, sin compañero, imaginando que hay oponentes alrededor.\\
+
+Cada poomsae sigue un dibujo en el piso, que se llama línea de desplazamiento o diagrama, y siempre empieza y termina en el mismo lugar.\\
+
+Se puede comparar con una coreografía de baile, pero con una diferencia importante: cada movimiento tiene un propósito de defensa personal. Un bloqueo bajo, por ejemplo, sirve para desviar una patada que viene hacia el abdomen o las piernas.\\
+
+Por eso no basta con “hacer los movimientos”: hay que hacerlos en la posición correcta para que funcionen.
+Los poomsae sirven para varias cosas:
+
+\begin{itemize}
+    \item Aprender la técnica correcta: al repetir los movimientos muchas veces, el cuerpo memoriza la forma correcta.
+    \item Mejorar el equilibrio y la fuerza de las piernas: muchas posiciones son bajas y hay que sostenerlas sin perder estabilidad.
+    \item Entrenar la concentración: hay que recordar el orden, la dirección y el ritmo.
+    \item Pasar exámenes de cinturón: en cada examen se pide un poomsae diferente.
+    \item Competir: existen torneos solo de poomsae, donde los jueces califican qué tan bien se ejecutan.
+\end{itemize}
+\subsection{Los poomsae Taegeuk}
+Para los cinturones de colores existe una serie de ocho poomsae llamados Taegeuk, del Il Jang (el uno) al Pal Jang (el ocho).\\
+
+La palabra Taegeuk se relaciona con el símbolo del círculo rojo y azul que aparece en la bandera de Corea, y que representa el equilibrio entre fuerzas opuestas, como el día y la noche.\\
+
+Cada Taegeuk está asociado a uno de los ocho trigramas (grupos de tres líneas) que rodean ese círculo en la bandera, y cada uno tiene un significado distinto: el cielo, el lago, el fuego, el trueno, el viento, el agua, la montaña y la tierra.
+
+\subsection{Taegeuk Chil Jang, el poomsae que elegí}
+
+Taegeuk Chil Jang es el séptimo poomsae de la serie Taegeuk. Chil significa “siete” en coreano y jang quiere decir “capítulo” o “parte”, así que su nombre significa “la séptima parte del Taegeuk”. Normalmente se aprende con cinturón rojo, cuando el alumno ya se está preparando para la cinta negra.\\
+
+Este poomsae representa el trigrama Gan, que simboliza la montaña. La idea es que, como una montaña, el practicante debe ser firme, estable y difícil de mover. También enseña que hay que saber cuándo avanzar y cuándo detenerse.\\
+
+Por eso el Kukkiwon enseña que sus movimientos deben verse firmes e inamovibles. Tiene alrededor de 25 movimientos (el número cambia un poco según cómo se cuenten) y termina con un golpe lateral en posición de jinete, acompañado del kihap.\\
+
+En Taegeuk Chil Jang aparece por primera vez la posición de tigre (beom seogi). También se aprenden bloqueos que usan los dos brazos al mismo tiempo en direcciones distintas, como el bloqueo de tijera (gawi makgi), y técnicas como el golpe con la rodilla sujetando al oponente.\\
+
+Lo elegí porque tiene muchas posiciones distintas (de tigre, larga, hacia atrás y de jinete), y cada una tiene ángulos de rodilla diferentes, lo que lo hace muy interesantea la hora de realizar las mediciones, además porque es un poomsae con muchos detalles finos en el que es fácil perder puntos.
+
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=.6\linewidth]{imagenes/Taegeuk chill.png}
+    \caption{Principales técnicas en la taeguk chill.}
+    \label{fig:taeguk_chill}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+\subsection{¿Cómo se califica un poomsae?}
+En las competencias de poomsae, los jueces no solo revisan que el alumno haga los movimientos en el orden correcto. En las reglas de la World Taekwondo la calificación se divide en dos partes: la exactitud, que revisa que cada técnica y cada posición estén bien hechas, y la presentación, que revisa cosas como la velocidad, la fuerza, el ritmo, el equilibrio y la expresión de energía. La exactitud vale 4 puntos y la presentación 6, de un total de 10.\\
+
+Esto es interesante para mi proyecto, porque la computadora solo puede ayudar con una parte de la exactitud: la forma de las posiciones. La fuerza, el ritmo y la actitud son mucho más difíciles de medir, como explico en el capítulo de limitaciones.
+
+\subsection{¿Por qué importan los ángulos?}
+
+Cuando mi instructor me corrige, casi siempre está hablando de ángulos, aunque no use esa palabra. Por ejemplo:
+
+\begin{itemize}
+    \item En la posición de tigre (beom seogi), las dos rodillas están dobladas y casi todo el peso va en la pierna de atrás. Si la rodilla de atrás está muy estirada, la posición queda alta y el pie de adelante termina cargando peso, así que ya no podría patear rápido con él.
+    \item En la posición adelantada larga (ap kubi), la rodilla de adelante debe estar bien doblada y la pierna de atrás estirada. Si la rodilla de adelante está casi recta, la posición es muy alta y pierdo estabilidad; si está doblada de más, me cuesta moverme rápido.
+    \item En la posición de jinete (juchum seogi), las dos rodillas se doblan hacia afuera, como si estuviera montando a caballo, y deben quedar dobladas más o menos igual. Si una rodilla está más doblada que la otra, el peso no queda repartido.
+    \item En el bloqueo medio (momtong an makgi), el codo queda doblado, con el antebrazo hacia arriba protegiendo el tronco. Si el brazo queda muy estirado o muy cerrado, el bloqueo pierde fuerza.
+\end{itemize}
+
+Los ángulos importan por tres motivos. El primero es la eficacia: un bloqueo con el ángulo correcto desvía mejor el golpe. El segundo es la estabilidad: las posiciones bien hechas reparten el peso del cuerpo y evitan que me caiga o me empujen. Y el tercero es la salud: doblar las rodillas de forma incorrecta, por ejemplo con la rodilla hacia adentro, puede causar dolor o lesiones con el tiempo.\\
+
+Como los ángulos se pueden medir en grados, son una buena forma de convertir las correcciones del instructor en números. Y los números son justo lo que una computadora puede calcular.
+
+\section{Qué es la visión por computadora}
+Ver no es lo mismo para una computadora
+Cuando yo veo una foto de mi clase de taekwondo, reconozco de inmediato a mis compañeros, sus doboks y sus cinturones.\\
+
+No tengo que pensar: mi cerebro lo hace solo. Para una computadora es muy distinto. Una computadora no “ve” personas ni objetos; para ella, una imagen es solo una enorme tabla de números.
+Las imágenes digitales están formadas por puntitos muy pequeños llamados píxeles. Una foto de un teléfono puede tener millones de píxeles.\\
+
+Cada píxel guarda tres números: cuánto rojo, cuánto verde y cuánto azul tiene, cada uno del 0 al 255. Por ejemplo, un píxel negro es (0, 0, 0), un píxel blanco es (255, 255, 255) y un píxel rojo intenso es (255, 0, 0). Así que, para la computadora, la foto de mi clase es una lista de millones de números, y su trabajo es descubrir qué hay en la imagen a partir de esos números.\\
+
+
+Un video es todavía más trabajo, porque es una serie de imágenes que pasan muy rápido, normalmente unas 30 por segundo. Cada una de esas imágenes se llama cuadro o frame. Si mi poomsae dura unos 30 segundos, el video tiene alrededor de 900 cuadros.\\
+
+La visión por computadora es una parte de la informática que busca que las computadoras puedan entender lo que hay en imágenes y videos. Algunas de sus tareas son:
+
+\begin{itemize}
+    \item Clasificar: decir qué hay en una imagen (por ejemplo, “esto es un perro”).
+    \item Detectar: encontrar dónde está cada cosa (por ejemplo, dibujar un rectángulo alrededor de cada persona).
+    \item Seguir: saber hacia dónde se mueve algo de un cuadro al siguiente.
+    \item Estimar la pose: encontrar las partes del cuerpo de una persona y cómo está colocada. Esta es la tarea que uso en mi proyecto.
+\end{itemize}
+
+\subsection{ Ejemplos en la vida diaria}
+Aunque no lo notemos, usamos visión por computadora todos los días:
+
+\begin{itemize}
+    \item El teléfono que se desbloquea al reconocer la cara de su dueño.
+    \item Los filtros de videollamadas y redes sociales que ponen orejas de animal o lentes sobre la cara.
+    \item Las cámaras que leen las placas de los autos en algunas casetas y estacionamientos.
+    \item Los autos que avisan al conductor si se está saliendo del carril.
+    \item Los videojuegos que se controlan moviendo el cuerpo frente a una cámara.
+    \item En el deporte, sistemas que ayudan a los árbitros a revisar jugadas, o que analizan los movimientos de atletas para mejorar su técnica.
+\end{itemize}
+
+\subsection{¿Cómo aprende una computadora a ver?}
+Antes, los programadores intentaban escribir reglas a mano, como “una cara tiene dos ojos oscuros arriba de una nariz”. Pero esas reglas fallaban mucho: con otra luz, otro ángulo o un sombrero, ya no funcionaban. Hoy se usa algo llamado aprendizaje automático (en inglés, machine learning).
+La idea es parecida a como yo aprendí taekwondo.\\
+
+Al principio no sabía cómo era un buen bloqueo; mi instructor me mostró muchos ejemplos y me corrigió muchas veces, hasta que aprendí a reconocerlo. Con la computadora pasa algo similar: se le muestran miles de fotos de personas donde alguien ya marcó a mano dónde están los hombros, los codos, las rodillas, etcétera.\\
+
+El programa intenta adivinar dónde están esos puntos, compara su respuesta con la correcta y se va ajustando poco a poco. Después de ver muchísimos ejemplos, aprende a encontrar los puntos en fotos que nunca había visto.\\
+
+A lo que resulta de ese entrenamiento se le llama modelo. El modelo es como un “experto” que ya aprendió, y que ahora podemos usar en nuestras propias imágenes sin tener que entrenarlo otra vez.
+
+\section{Cómo “ve” el cuerpo la computadora}
+La estimación de pose es la tarea de encontrar, en una imagen, dónde están las articulaciones y otras partes importantes del cuerpo de una persona. El resultado es un conjunto de puntos, llamados puntos clave o landmarks, unidos con líneas. Al dibujarlos encima de la imagen, parecen un esqueleto de palitos, como los que dibujamos cuando éramos más pequeños.\\
+
+Este esqueleto no es el esqueleto de huesos de verdad; es más bien un “mapa” simplificado de cómo está colocado el cuerpo. Pero para medir posturas es justo lo que necesitamos, porque las posturas del taekwondo dependen de cómo están colocados los brazos, las piernas y el tronco.
+\subsection{MediaPipe Pose y sus 33 puntos}
+Para este proyecto usamos MediaPipe Pose, una herramienta gratuita creada por Google. MediaPipe Pose recibe una imagen o un video y encuentra 33 puntos del cuerpo. Entre ellos están la nariz, los ojos, las orejas, los hombros, los codos, las muñecas, algunos dedos de las manos, las caderas, las rodillas, los tobillos, los talones y las puntas de los pies.\\
+
+El programa funciona en dos pasos. Primero busca dónde está la persona en la imagen. Después, mirando solo esa zona, ubica los 33 puntos. En un video no tiene que buscar a la persona desde cero en cada cuadro: aprovecha que sabe dónde estaba en el cuadro anterior, y eso lo hace mucho más rápido. Por eso puede funcionar incluso en un teléfono, casi en tiempo real.\\
+
+De los 33 puntos, para mi proyecto solo necesité 12: los de los hombros, codos, muñecas, caderas, rodillas y tobillos, de ambos lados del cuerpo. Cada punto tiene un número, que es como su “nombre” dentro del programa.\\
+
+Un detalle curioso: “izquierdo” y “derecho” se refieren al cuerpo de la persona, no a cómo la vemos en la pantalla. Si estoy de frente a la cámara, mi lado izquierdo aparece del lado derecho de la imagen, como en un espejo al revés. Esto nos confundió al principio, así que tuvimos que fijarnos bien qué rodilla estábamos midiendo.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=.5\linewidth]{imagenes/Esqueleto utilizando MediaPipe.png}
+    \caption{Esqueleto simplificado con los 33 puntos que ubica MediaPipe Pose. En rojo, los puntos que usé para medir ángulos.}
+    \label{fig:Esqueleto_MediaPipe}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{imagenes/Puntos de MediaPipe Pose usados en este proyecto.png}
+    \caption{Puntos de MediaPipe Pose usados en este trabajo.}
+    \label{fig:Puntos_MediaPipe}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+\subsection{De puntos a ángulos}
+Una vez que tenemos los puntos, medir un ángulo es como en la clase de matemáticas. Un ángulo se forma con tres puntos: dos puntos en los extremos y uno en medio, que es el vértice. Por ejemplo, para medir cuánto está doblada la rodilla, usamos:
+
+\begin{itemize}
+    \item Punto A: la cadera.
+    \item Punto B (vértice): la rodilla.
+    \item Punto C: el tobillo.
+\end{itemize}
+
+Si unimos la cadera con la rodilla tenemos una línea que representa el muslo, y si unimos la rodilla con el tobillo tenemos otra línea que representa la espinilla. El ángulo entre esas dos líneas, medido en la rodilla, nos dice qué tan doblada está la pierna.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.7\linewidth]{imagenes/El ángulo de la rodilla se fgorma con tres puntos..png}
+    \caption{El ángulo de la rodilla se forma con tres puntos: cadera, rodilla y tobillo.}
+    \label{fig:Ángulo_rodilla}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+Para entender los números hay que recordar que 180$^{\circ}$ es un ángulo llano, es decir, una línea recta: la pierna totalmente estirada. Mientras más se dobla la rodilla, más pequeño se vuelve el ángulo. Un ángulo de 90$^{\circ}$ sería una rodilla doblada en escuadra, como cuando estamos sentados en una silla.\\
+
+Para el codo es lo mismo, pero con otros tres puntos: el hombro, el codo (vértice) y la muñeca. Un brazo estirado está cerca de 180$^{\circ}$ y un brazo doblado en escuadra está cerca de 90$^{\circ}$.\\
+
+En el nivel que elegí para este proyecto, la computadora solo dibuja los puntos y las líneas, y yo mido los ángulos con un transportador sobre las imágenes. Un programa también podría hacer esa cuenta solo, usando matemáticas (trigonometría), pero quise hacerlo a mano para entender bien qué significa cada número.
+\subsection{Comparar con una postura de referencia}
+
+Un número solo no dice mucho. Si mi rodilla mide 130° en ap kubi, ¿eso está bien o mal? Para saberlo necesito algo con qué compararlo: una referencia. En este proyecto la referencia es mi instructora, (Isabel Rivera 3er Dan).\\ 
+
+Ella hizo las mismas posturas frente a la cámara, medimos sus ángulos de la misma forma y luego calculamos la diferencia entre sus ángulos y los míos.
+La diferencia se calcula restando el número más pequeño al más grande. Por ejemplo, si mi rodilla mide 130$^{\circ}$ y la de mi instructor mide 115$^{\circ}$, la diferencia es 130  115 = 15$^{\circ}$. Mientras más pequeña sea la diferencia, más parecida es mi postura a la suya.
+
+\section{Mi experimento: el poomsae que elegí y lo que medí}
+
+Taegeuk Chil Jang tiene 33 movimientos y 25 secuenciaS, pero medir todos habría sido demasiado trabajo y muy difícil de comparar. Por eso elegí solo cuatro posturas clave: tres posiciones de piernas, que son la base de todo el poomsae, y un bloqueo de brazo tal como se muestra en la figura (\ref{fig:Posturas_elegidas}).\\
+
+La primer postura elegida, fue Bom sogui (posición de tigre), posteriormente se realizó un programa en el lenguaje de Phyton (podemos ver el código en ()), después  utilizando MediaPipe Rose se obtuvieron las medidas de los ángulos.\\
+
+Primero se analizó mi posición Bom sogui, en la figura (\ref{fig:Posicion_Bom_Sogui1_Jared}), se puede observar la medida del ángulo de mi rodilla de atrás (rodilla que carga el peso), con un valor de 174$^{\circ}$ y en ángulo que se formó con mi pierna derecha con un valor de 138$^{\circ}$ y una técnica Batagson Montong an Maki, donde se obtiene un ángulo en el codo derecho de 71$^{\circ}$.\\
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.3\linewidth]{imagenes/Posicion_tigre_Jared.png}
+    \caption{Posición Bom sogui (posición de tigre) realizada por Jared en el primer movimiento.}
+    \label{fig:Posicion_Bom_Sogui1_Jared}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+El segundo movimiento es una patada Ap chagui, puede observarse este movimiento, en la figura (\ref{fig:Ap_Chagui2_Jared}), se obtuvo un valor del ángulo en la rodilla derecha de 145$^{\circ}$ y en la rodilla izquierda 83$^{\circ}$.\\
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.3\linewidth]{imagenes/Ap_Chagui_mov2_Jared.png}
+    \caption{Ap Chagui en el segundo movimiento realizada por Jared.}
+    \label{fig:Ap_Chagui2_Jared}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+Volvemos a la posición Bom sogui y ejecutamos Montong maki, en la figura (\ref{Bom_sogui_Montong_Maki2_Jared}), podemos observar los ángulos de la rodilla derecha 169$^{\circ}$ y un ángulo de la rodilla izquierda de 168$^{\circ}$, también un ángulo para el codo derecho de 83$^{\circ}$.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.3\linewidth]{imagenes/Bom_sogui_Montong_Maki_Jared2.png}
+    \caption{Posición Bom sogui, ejecutando Montong Maki realizada por Jared, en el tiempo 7.4 s.}
+    \label{Bom_sogui_Montong_Maki2_Jared}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+Giramos y en el movimiento 4, volvemos a la posición Bom sogui y ejecutamos Batagson Montong an Maki, en la figura (\ref{Bom_sogui_Montong_Maki3_Jared}), podemos observar los valores de los ángulos, en la rodilla derecha de 174$^{\circ}$, rodilla izquierda de 165$^{\circ}$, codo izquierdo 60$^{\circ}$ y el codo derecho un ángulo de 124$^{\circ}$.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.3\linewidth]{imagenes/Bom_sogui_Montong_Maki_Jared3.png}
+    \caption{Posición Bom sogui, ejecutando Batagson Montong an Maki, en el cuarto movimiento realizada por Jared, en el tiempo 8.2 seg.}
+    \label{Bom_sogui_Montong_Maki3_Jared}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+En el quinto movimiento se realiza una patada Ap chagui, la cuál se puede observar en la figura (\ref{fig:Ap_Chagui4_Jared}), con un ángulo de 162$^{\circ}$ y en la rodilla izquierda un ángulo de 150$^{\circ}$.\\
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.3\linewidth]{imagenes/Ap_Chagui_mov4_Jared.png}
+    \caption{Ap chagui en el movimiento 4, realizada por Jared.}
+    \label{fig:Ap_Chagui4_Jared}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+Regresando a la posición Bom sogui y la técnica Montong Maki, en la figura (\ref{fig:Bom_Sogui6_Jared}), podemos ver los valores de los ángulos en la pierna derecha de 165$^{\circ}$, rodilla izquierda de 156$^{\circ}$ y codo izquierdo de 56$^{\circ}$.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.25\linewidth]{imagenes/Bom_sogui_Montong_Maki_Jared4.png}
+    \caption{Posición Bom sogui con técnica Montong Maki en el sexto movimiento, realizada por Jared, en el tiempo 10.4seg.}
+    \label{fig:Bom_Sogui6_Jared}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+En los siguientes dos movimientos 7 y 8 realizamos la posición Tuit Kubi con la técnica Sonnal are Maki, en la figura (\ref{fig:Tuit_kubi7_Jared}) pueden verse los ángulos formados por la rodilla derecha de 170$^{\circ}$, rodilla izquierda un ángulo de 172$^{\circ}$ y en el codo izquierdo 170$^{\circ}$.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.3\linewidth]{imagenes/Tuit_Kubi_Sonnal_are_maki_Jared7.png}
+    \caption{Posición Tuit Kubi con técnica Sonnal are Maki en el séptimo movimiento, realizada por Jared, en el tiempo 11.3seg.}
+    \label{fig:Tuit_kubi7_Jared}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia, extracto del video realizado en MediaPipe Rose.}}
+\end{figure}
+
+En el octavo movimiento, los ángulos formados en la rodilla derecha y en la rodilla izquierda fueron de 174$^{\circ}$ y 160$^{\circ}$ respectivante, en el codo derecho un ángulo de 176$^{\circ}$ y un ángulo de 174$^{\circ}$ en el codo izquierdo, tal como puede verse en la figura (\ref{fig:Tuit_kubi8_Jared}).\\
+
+En el noveno movimiento, en la posición Bom sogui con la técnica Goduro batagson montong an maki, los ángulos formados en la rodilla derecha fue de  171$^{\circ}$ y en el codo derecho de 115$^{\circ}$, 
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.3\linewidth]{imagenes/Tuit_Kubi_Sonnal_are_maki_Jared8.png}
+    \caption{Posición Tuit Kubi con técnica Sonnal are Maki en el octavo movimiento, realizada por Jared, en el tiempo 12.1seg.}
+    \label{fig:Tuit_kubi8_Jared}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia, extracto del video realizado en MediaPipe Rose.}}
+\end{figure}
+
+En la tabla (\ref{fig:Tabla_Posiciones_taeguk_7}), podemos observar las posiciones y en la tabla (\ref{fig:Tabla_tecnicas_taeguk_7})zlas técnicas realizadas en la taeguk Chil Chang, las primeras 10 secuencias y los 12 movimientos de la forma 7, incluyendo los ángulos formados en las rodillas y codos. 
+
+\begin{figure}
+     \centering 
+      \subfloat[Mov.9]{
+       \includegraphics[width=0.29\linewidth]{imagenes/Bom_sogui_Goduro_batagson_montong_an_maki7.png}}
+     \subfloat[Mov.10]{
+     \includegraphics[width=0.25\linewidth]{imagenes/Bom_sogui_Goduro_dung_chumok_apechigui8.png}}
+ \caption{Secuencia 7 y 8 de la Taeguk Chil Chang }
+ \label{fig:placeholder}
+\end{figure}
+   
+
+
+\begin{figure}
+     \centering 
+      \subfloat[Mov.11]{
+       \includegraphics[width=0.25\linewidth]{imagenes/Bom_sogui_Goduro_batagson_montong_an_maki9.png}}
+     \subfloat[Mov.12]{
+     \includegraphics[width=0.27\linewidth]{imagenes/Bom_sogui_Goduro_dung_chumok_apechigui10.png}}
+ \caption{Secuencia 9 y 10 de la Taeguk Chil Chang }
+ \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{imagenes/Tabla_posiciones_Taeguk_7.png}
+    \caption{Tabla de posiciones en la Taeguk Chil Chang.}
+    \label{fig:Tabla_Posiciones_taeguk_7}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia.}}
+\end{figure}
+
+En la secuencia 11, tenemos la posición Moa sogui y Bo chumok chumbi contando los 8 tiempos, tal como se muestra en la figura (\ref{fig:Moa_sogui_8tiempos})
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.25\linewidth]{imagenes/Moa_sogui_Bo_chumok_chumbi_8tiempos.png}
+    \caption{Posición Moa sogui con técnica Bo chumok chumbi en 8 tiempos .}
+    \label{fig:Moa_sogui_8tiempos}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia.}}
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=.8\linewidth]{imagenes/Tabla_tecnicas_Taeguk_7.png}
+    \caption{Tabla de técnicas en la Taeguk Chil Chang.}
+    \label{fig:Tabla_tecnicas_taeguk_7}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia.}}
+\end{figure}
+
+En la figura (\ref{fig:Ap_kubi_sogui_14_17}), podemos observar la posición Ap kubi sogui con la técnica Dubong gawi maki, en el inciso a) el moviento 14, en el inciso c) y d) la secuencia número 13. En la tabla (\ref{fig:Tabla_Posiciones_taeguk_7}), los ángulos de cada una de las posiciones.
+
+En la secuencia 14, tenemos la posición Ap kubi sogui con la técnica Gecho montong maki, tal como se muestra en la figura (\ref{fig:Mov18}).
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=.25\linewidth]{imagenes/Ap_kubi_sogui_Gecho_Montong_maki18.png}
+    \caption{Secuencia 14, Ap kubi sogui Gecho Montong Maki.}
+    \label{fig:Mov18}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia.}}
+\end{figure}
+
+En la secuencia 15, tenemos la técnica Dangkio ollyo murup chigui, véase la figura (\ref{fig:Secuencias_15_16_17}) en el inciso a), en el inciso b) la posición Tuit koa sogui junto con la técnica Du checho jirugui y en el inciso c) la posición Ap kubi sogui, con la técnica Okgoro are maki y por último en el inciso d) la posición Ap kubi sogui con la técnica Gecho Montong Maki.
+
+
+%Movimientos 14,15,16,17 Ap kubi sogui%
+
+\begin{figure}[h]
+    \centering
+    \begin{subfigure}[b]{0.24\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_kubi_sogui_Dubong_gawi_maki14.png}
+        \caption{Ap kubi sogui }
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.21\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_kubi_sogui_Dubong_gawi_maki15.png}
+        \caption{Ap kubi sogui }
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.24\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_kubi_sogui_Dubong_gawi_maki16.png}
+        \caption{Ap kubi sogui }
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.21\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_kubi_sogui_Dubong_gawi_maki17.png}
+        \caption{Ap kubi sogui }
+    \end{subfigure}
+    \caption{Posición Ap kubi sogui con técnica Dubong gawi maki, secuencia 12 y 13 de la Taeguk Chil Chang.}
+    \label{fig:Ap_kubi_sogui_14_17}
+\end{figure}
+
+%Movimientos 19,20,21,22 %
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.23\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Dangkio_ollyo_murup_chigui_19.png}
+        \caption{Daglio ollyo}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.24\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Tuit_koa_sogui_Du_checho_jirugui_20.png}
+        \caption{Tuit koa sogui }
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.27\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_kubi_sogui_Okgoro_are_maki_21.png}
+        \caption{Okgoro are Maki }
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.20\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_kubi_sogui_Gecho_Montong_maki22.png}
+        \caption{Ap kubi}
+    \end{subfigure}
+    \caption{Secuencias 15, 16 y 17 de la Taeguk Chil Chang.}
+    \label{fig:Secuencias_15_16_17}
+\end{figure}
+
+
+%Movimientos 23,24,25 y 26, secuencia 18, 19 y 20%
+
+\begin{figure}[htbp]
+    \centering
+    \begin{subfigure}[b]{0.325\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Dangkio_ollyo_murup_chigui_23.png}
+        \caption{Daglio ollyo}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.23\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Tuit_koa_sogui_Du_checho_jirugui_24.png}
+        \caption{Tuit koa sogui }
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_kubi_sogui_Okgoro_are_maki_25.png}
+        \caption{Ap kubi sogui}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.165\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_sogui_Dung_chumok_bakat_chigui_26.png}
+        \caption{Ap kubi}
+    \end{subfigure}
+    \caption{Secuencias 18, 19 y 20 de la Taeguk Chil Chang.}
+    \label{fig:Secuencias_18_19_20}
+\end{figure}
+
+
+%Movimientos 27,28,29 y 30, secuencia 21, 22 y 23%
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.23\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Piochok chagui_27.png}
+        \caption{piochok}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.24\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Chu_chum_sogui_28.png}
+        \caption{Chu chum}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.19\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Ap_sogui_Dung_chumok_bakat_chigui_29.png}
+        \caption{Ap kubi}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.22\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Piochok chagui_30.png}
+        \caption{Ap kubi}
+    \end{subfigure}
+    \caption{Secuencias 21, 22 y 23 de la Taeguk Chil Chang.}
+    \label{fig:Secuencias_21_22_23}
+\end{figure}
+
+%Movimientos 31,32 y 33, secuencia 24 y 25%
+
+\begin{figure}[h]
+    \centering
+    \begin{subfigure}[b]{0.23\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Chu_chum_sogui_Montong_piochok_palkup_chigui_31.png}
+        \caption{piochok palkup}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Chu_chum_sogui_Jansonnal_montong_yop_maki_32.png}
+        \caption{Chu chum sogui }
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagenes/Chu_chum_sogui_Yop_jirugui_KIAP.png}
+        \caption{Yop jirugui KIAP}
+    \end{subfigure}
+    \caption{Secuencias 24 y 25 de la Taeguk Chil Chang.}
+    \label{fig:Secuencias_24_25}
+\end{figure}
+
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\linewidth]{imagenes/Posturas elegidas en e; Chill Jang.png}
+    \caption{Posturas elegidas y ángulos medidos.}
+    \label{fig:Posturas_elegidas}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+Elegí estas posturas por tener cierto grado de dificultad. En beom seogi me fijé en la rodilla de atrás, porque es la que sostiene el peso; en ap kubi, en la rodilla de adelante; en juchum seogi medí las dos rodillas para ver si estaban dobladas igual; y en el bloqueo me fijé en el codo del brazo que bloquea.
+
+En la tabla (), se muestran los resultados obtenidos de las mediciones de los ángulos formados con las rodillas de las posiciones 13 a la 33 y en la tabla las técnicas.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\linewidth]{imagenes/Posturas elegidas en e; Chill Jang.png}
+    \caption{Posturas elegidas y ángulos medidos.}
+    \label{fig:Posturas_elegidas}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+
+\section{Resultados obtenidos en la Taeguk de mi instructora Isabel Gpe. Rivera Martinez }
+
+Luego comparamos la posición Bom sogi de mi instructora la profesora Isabel Gpe. Rivera Martinez C.N 3er DAN, véase figura () y el ángulo de su rodilla de atrás tuvo un valor de.\\
+
+
+
+\section{Materiales}
+
+\begin{itemize}
+    \item Un teléfono con cámara para grabar los videos
+    \item Un tripié o un soporte para que el teléfono no se moviera (también se puede apoyar en una pila de libros).
+    \item Una computadora para obtener las imágenes con el esqueleto dibujado.
+    \item Una hoja de registro para anotar los resultados (ver Anexo A).
+    \item Programa MediaPipe Rose
+    \item Mi dobok y la ayuda de mi instructora.
+\end{itemize}
+
+\section{Cómo obtuvimos el esqueleto}
+
+Con los videos listos, mis papás usaron MediaPipe Pose en la computadora para que el programa dibujara el esqueleto sobre las imágenes. Después elegimos, de cada video, el cuadro donde la postura ya estaba terminada y quieta, y guardamos una captura de pantalla con el esqueleto dibujado. Así obtuvimos 4 posturas × 3 repeticiones = 12 imágenes mías y otras 12 de mi instructor.
+
+\section{El semáforo: ¿qué tan parecidos son?}
+Para que los resultados fueran fáciles de entender, inventamos un semáforo. Calculamos la diferencia entre mi promedio y el de mi instructor y le pusimos un color.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.8\linewidth]{imagenes/Reglas del semaforo para comparar mis ángulos con los ángulos de mi instructora.png}
+    \caption{Reglas del senáforo para conparar mis ángulos con los d emi instructora.}
+    \label{fig:Semáforo_ángulos}
+    \textit{\fontsize{10}{12}\selectfont {Fuente: Elaboración propia}}
+\end{figure}
+
+Elegimos estos límites porque una diferencia de unos pocos grados es difícil de notar a simple vista y además puede venir del error de medir con el transportador. En cambio, una diferencia de más de 20° ya se nota claramente al ver las dos imágenes juntas.
+
+\section{Gráfica de comparación}
+
+En la siguiente gráfica dibujé, para cada postura, una barra con mi ángulo y otra con el de mi instructor. Así se ve rápido en qué posturas estamos parecidos y en cuáles no.
+
+\section{Interpretación de los resultados}
+
+\begin{itemize}
+    \item ¿En qué postura me parezco más a mi instructor? ¿Por qué creo que pasa eso?
+    \item ¿En qué postura hay más diferencia? ¿Mi rodilla o codo está más doblado o más estirado que el de él?
+    \item ¿Coincide el resultado con lo que mi instructor me corrige en clase?
+    \item ¿Se cumplió mi hipótesis? ¿En qué sí y en qué no?
+    \item ¿Mis tres mediciones de cada postura salieron parecidas entre sí, o muy distintas? (Si salieron muy distintas, puede ser que no hice la postura igual cada vez, o que la medición tiene errores).
+\end{itemize}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
