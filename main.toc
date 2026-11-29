@@ -1,58 +1,58 @@
 \babel@toc {spanish}{}\relax 
-\contentsline {chapter}{\numberline {1}Historia a nivel mundial del Tekwondo}{3}{chapter.1}%
-\contentsline {section}{\numberline {1.1}Raíces antiguas en Corea}{3}{section.1.1}%
-\contentsline {section}{\numberline {1.2}De la ocupación japonesa a las primeras escuelas}{4}{section.1.2}%
-\contentsline {section}{\numberline {1.3}El nacimiento del nombre “taekwondo” (1955)}{4}{section.1.3}%
-\contentsline {section}{\numberline {1.4}La salida al mundo: la ITF y la WT}{4}{section.1.4}%
-\contentsline {section}{\numberline {1.5}El camino a los Juegos Olímpicos}{5}{section.1.5}%
-\contentsline {chapter}{\numberline {2}Historia del Taekwondo en México}{7}{chapter.2}%
-\contentsline {chapter}{\numberline {3}Filosofía del Taekwondo}{11}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Los cinco principios del Taekwondo}{11}{section.3.1}%
-\contentsline {section}{\numberline {3.2}La cortesía de empezar y terminar siempre con un saludo}{12}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Los hwarang y sus valores}{12}{section.3.3}%
-\contentsline {section}{\numberline {3.4}El equilibrio: la idea del Taegeuk}{12}{section.3.4}%
-\contentsline {section}{\numberline {3.5}La montaña: la filosofía de Taegeuk Chil Jang}{12}{section.3.5}%
-\contentsline {section}{\numberline {3.6}El significado de los cinturones}{13}{section.3.6}%
-\contentsline {section}{\numberline {3.7}La filosofía del taekwondo y mi proyecto}{13}{section.3.7}%
-\contentsline {chapter}{\numberline {4}Significado del Taekwondo}{15}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Las tres partes de la palabra}{15}{section.4.1}%
-\contentsline {section}{\numberline {4.2}El “do” un camino que comparten otras artes marciales}{16}{section.4.2}%
-\contentsline {section}{\numberline {4.3}¿Por qué se eligió ese nombre?}{16}{section.4.3}%
-\contentsline {chapter}{\numberline {5}Terminología del Taekwondo}{17}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Los números}{17}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Órdenes en la clase}{18}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Partes del cuerpo y alturas}{19}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Principales posiciones en el Tekwondo}{19}{section.5.4}%
-\contentsline {section}{\numberline {5.5}Principales técnicas en el Taekwondo}{21}{section.5.5}%
-\contentsline {subsection}{\numberline {5.5.1}Técnicas de Defensa o Bloqueos (Makgi)}{21}{subsection.5.5.1}%
-\contentsline {subsection}{\numberline {5.5.2}Técnicas de Ataque con Manos (Jireugi y Chigi)}{22}{subsection.5.5.2}%
-\contentsline {subsection}{\numberline {5.5.3}Técnicas de Patadas (Chagi)}{22}{subsection.5.5.3}%
-\contentsline {section}{\numberline {5.6}¿Cómo se forman los nombres de las técnicas?}{23}{section.5.6}%
-\contentsline {chapter}{\numberline {6}¿Puede una computadora “ver” mi poomsae?}{25}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Introdcción}{25}{section.6.1}%
-\contentsline {section}{\numberline {6.2}Pregunta de investigación}{26}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Hipótesis}{26}{section.6.3}%
-\contentsline {section}{\numberline {6.4}Objetivos}{26}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Objetivo general}{26}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Objetivos específicos}{26}{subsection.6.4.2}%
-\contentsline {section}{\numberline {6.5}¿Cómo se realizó el proyecto?}{26}{section.6.5}%
-\contentsline {section}{\numberline {6.6}Qué es el poomsae y por qué es importante}{27}{section.6.6}%
-\contentsline {subsection}{\numberline {6.6.1}¿Qué es un poomsae?}{27}{subsection.6.6.1}%
-\contentsline {subsection}{\numberline {6.6.2}Los poomsae Taegeuk}{28}{subsection.6.6.2}%
-\contentsline {subsection}{\numberline {6.6.3}Taegeuk Chil Jang, el poomsae que elegí}{28}{subsection.6.6.3}%
-\contentsline {subsection}{\numberline {6.6.4}¿Cómo se califica un poomsae?}{30}{subsection.6.6.4}%
-\contentsline {subsection}{\numberline {6.6.5}¿Por qué importan los ángulos?}{30}{subsection.6.6.5}%
-\contentsline {section}{\numberline {6.7}Qué es la visión por computadora}{31}{section.6.7}%
-\contentsline {subsection}{\numberline {6.7.1} Ejemplos en la vida diaria}{32}{subsection.6.7.1}%
-\contentsline {subsection}{\numberline {6.7.2}¿Cómo aprende una computadora a ver?}{32}{subsection.6.7.2}%
-\contentsline {section}{\numberline {6.8}Cómo “ve” el cuerpo la computadora}{33}{section.6.8}%
-\contentsline {subsection}{\numberline {6.8.1}MediaPipe Pose y sus 33 puntos}{33}{subsection.6.8.1}%
-\contentsline {subsection}{\numberline {6.8.2}De puntos a ángulos}{34}{subsection.6.8.2}%
-\contentsline {subsection}{\numberline {6.8.3}Comparar con una postura de referencia}{36}{subsection.6.8.3}%
-\contentsline {section}{\numberline {6.9}Mi experimento: el poomsae que elegí y lo que medí}{36}{section.6.9}%
-\contentsline {section}{\numberline {6.10}Resultados obtenidos en la Taeguk de mi instructora Isabel Gpe. Rivera Martinez }{47}{section.6.10}%
-\contentsline {section}{\numberline {6.11}Materiales}{47}{section.6.11}%
-\contentsline {section}{\numberline {6.12}Cómo obtuvimos el esqueleto}{48}{section.6.12}%
-\contentsline {section}{\numberline {6.13}El semáforo: ¿qué tan parecidos son?}{48}{section.6.13}%
-\contentsline {section}{\numberline {6.14}Gráfica de comparación}{49}{section.6.14}%
-\contentsline {section}{\numberline {6.15}Interpretación de los resultados}{49}{section.6.15}%
+\contentsline {chapter}{\numberline {1}Historia a nivel mundial del Tekwondo}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Raíces antiguas en Corea}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}De la ocupación japonesa a las primeras escuelas}{6}{section.1.2}%
+\contentsline {section}{\numberline {1.3}El nacimiento del nombre “taekwondo” (1955)}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}La salida al mundo: la ITF y la WT}{6}{section.1.4}%
+\contentsline {section}{\numberline {1.5}El camino a los Juegos Olímpicos}{7}{section.1.5}%
+\contentsline {chapter}{\numberline {2}Historia del Taekwondo en México}{9}{chapter.2}%
+\contentsline {chapter}{\numberline {3}Filosofía del Taekwondo}{13}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Los cinco principios del Taekwondo}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}La cortesía de empezar y terminar siempre con un saludo}{14}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Los hwarang y sus valores}{14}{section.3.3}%
+\contentsline {section}{\numberline {3.4}El equilibrio: la idea del Taegeuk}{14}{section.3.4}%
+\contentsline {section}{\numberline {3.5}La montaña: la filosofía de Taegeuk Chil Jang}{14}{section.3.5}%
+\contentsline {section}{\numberline {3.6}El significado de los cinturones}{15}{section.3.6}%
+\contentsline {section}{\numberline {3.7}La filosofía del taekwondo y mi proyecto}{15}{section.3.7}%
+\contentsline {chapter}{\numberline {4}Significado del Taekwondo}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Las tres partes de la palabra}{17}{section.4.1}%
+\contentsline {section}{\numberline {4.2}El “do” un camino que comparten otras artes marciales}{18}{section.4.2}%
+\contentsline {section}{\numberline {4.3}¿Por qué se eligió ese nombre?}{18}{section.4.3}%
+\contentsline {chapter}{\numberline {5}Terminología del Taekwondo}{19}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Los números}{19}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Órdenes en la clase}{20}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Partes del cuerpo y alturas}{21}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Principales posiciones en el Tekwondo}{21}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Principales técnicas en el Taekwondo}{23}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Técnicas de Defensa o Bloqueos (Makgi)}{23}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Técnicas de Ataque con Manos (Jireugi y Chigi)}{24}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Técnicas de Patadas (Chagi)}{24}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}¿Cómo se forman los nombres de las técnicas?}{25}{section.5.6}%
+\contentsline {chapter}{\numberline {6}¿Puede una computadora “ver” mi poomsae?}{27}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Introdcción}{27}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Pregunta de investigación}{28}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Hipótesis}{28}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Objetivos}{28}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Objetivo general}{28}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Objetivos específicos}{28}{subsection.6.4.2}%
+\contentsline {section}{\numberline {6.5}¿Cómo se realizó el proyecto?}{28}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Qué es el poomsae y por qué es importante}{29}{section.6.6}%
+\contentsline {subsection}{\numberline {6.6.1}¿Qué es un poomsae?}{29}{subsection.6.6.1}%
+\contentsline {subsection}{\numberline {6.6.2}Los poomsae Taegeuk}{30}{subsection.6.6.2}%
+\contentsline {subsection}{\numberline {6.6.3}Taegeuk Chil Jang, el poomsae que elegí}{30}{subsection.6.6.3}%
+\contentsline {subsection}{\numberline {6.6.4}¿Cómo se califica un poomsae?}{32}{subsection.6.6.4}%
+\contentsline {subsection}{\numberline {6.6.5}¿Por qué importan los ángulos?}{32}{subsection.6.6.5}%
+\contentsline {section}{\numberline {6.7}Qué es la visión por computadora}{33}{section.6.7}%
+\contentsline {subsection}{\numberline {6.7.1} Ejemplos en la vida diaria}{34}{subsection.6.7.1}%
+\contentsline {subsection}{\numberline {6.7.2}¿Cómo aprende una computadora a ver?}{34}{subsection.6.7.2}%
+\contentsline {section}{\numberline {6.8}Cómo “ve” el cuerpo la computadora}{35}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}MediaPipe Pose y sus 33 puntos}{35}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {6.8.2}De puntos a ángulos}{36}{subsection.6.8.2}%
+\contentsline {subsection}{\numberline {6.8.3}Comparar con una postura de referencia}{38}{subsection.6.8.3}%
+\contentsline {section}{\numberline {6.9}Mi experimento: el poomsae que elegí y lo que medí}{38}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Resultados obtenidos en la Taeguk de mi instructora Isabel Gpe. Rivera Martinez }{50}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Materiales}{50}{section.6.11}%
+\contentsline {section}{\numberline {6.12}Cómo obtuvimos el esqueleto}{51}{section.6.12}%
+\contentsline {section}{\numberline {6.13}El semáforo: ¿qué tan parecidos son?}{52}{section.6.13}%
+\contentsline {section}{\numberline {6.14}Gráfica de comparación}{53}{section.6.14}%
+\contentsline {section}{\numberline {6.15}Interpretación de los resultados}{53}{section.6.15}%
